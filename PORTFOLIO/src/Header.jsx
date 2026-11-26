@@ -11,7 +11,7 @@ function Header(){
             <a href="/" id="togglehome">
                 <div className="logo-container">
                     <div className="logo">
-                        <img src={image} alt="logo" />
+                        <img src={image} alt="Denis Ondeyo, full-stack developer - DenovaTech" />
 
                     </div>
                     <div className="my-brand">

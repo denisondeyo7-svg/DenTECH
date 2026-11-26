@@ -1,36 +1,6 @@
-
-import { useEffect ,useState } from "react";
 import Projects from "./Projects.jsx"
-
-
   
 function Myservices(){
-    const[ projects,setProject] = useState([]);
-  const[ message,setmessage] = useState("");
-
-  useEffect(()=>{
-
-    fetch("http://localhost/dentech-backend/projects.php",{
-      method:"GET",
-      credentials:"include",
-    })
-
-    .then(response=> response.json())
-    .then(result=>{
-      if(result.success){
-        setProject(result.data);
-      }
-      else{
-        setmessage(result.message);
-      }
-    })
-
-    .catch(error=>{
-      console.log("error:",error);
-    });
-
-  },[]);
-    
 
     const services = [
         {number:"1" ,i:"fas fa-code",Skill:"Web Development" ,AboutSkill:"Building responsive, modern, and functional websites tailored to different needs."},
