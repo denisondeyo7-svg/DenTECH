@@ -56,7 +56,7 @@ function Projects() {
               <div className="btn">
 
                 <a href={project.url} target="_blank" rel="noopener noreferrer">
-                  <button className="view"> Live Site</button>
+                  <button className="view"> Live Site <i className="fas fa-arrow-right"></i></button>
                 </a>
 
                 <p>{project.status}</p>

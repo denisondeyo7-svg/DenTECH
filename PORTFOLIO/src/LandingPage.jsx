@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import avatar from './assets/1785572016414 (1).png'
+import avatar from './assets/1785572016414.webp'
 function LandingPageContent(){
 
     const Content =[
@@ -32,7 +32,7 @@ function LandingPageContent(){
                 
                 
 
-                <h1 className="myname"> <span className="den">Meet  <i>Denis Ondeyo</i></span></h1>
+                <h1 className="myname"> <span className="den"> <i>Denis Ondeyo</i></span></h1>
                 {Content.map((Content)=>(
                     <div className="herosContent"key={Content.number}>
                         <h2>{Content.developer}</h2>

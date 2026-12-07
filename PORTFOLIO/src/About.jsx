@@ -1,4 +1,4 @@
-import aboutImage from './assets/1785572016414 (1).png'
+import aboutImage from './assets/1785572016414.webp'
 import { Link } from 'react-router-dom'
 function About(){
 

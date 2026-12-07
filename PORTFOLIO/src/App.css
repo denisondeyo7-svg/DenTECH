@@ -609,7 +609,7 @@ header nav a:hover {
 
   z-index: 1000;
 
-  right: 22px;
+  right:20px;
 
   bottom: 3rem;
 
@@ -619,9 +619,9 @@ header nav a:hover {
 
   padding: 10px;
 
-  height: 4rem;
+  height: 3rem;
 
-  width: 4rem;
+  width: 3rem;
 }
 .whatsapp::before,
 .whatsapp::after {
@@ -662,7 +662,7 @@ header nav a:hover {
 }
 
 .whatsapp i {
-  font-size: 40px;
+  font-size: 30px;
 
   color: #000;
 }
@@ -930,7 +930,7 @@ header nav a:hover {
   gap: 12px;
   border-radius: 3px;
   width: 500px;
-  box-shadow:inset 0 0 4px rgba(1, 255, 255, 0.308);
+  border-bottom: 1px solid aqua;
   height: auto;
 
 }
@@ -946,7 +946,7 @@ header nav a:hover {
   color: #fff;
 }
 .image {
-  height: 300px;
+  height: 250px;
   width: 100%;
   border: 1px solid rgba(0, 255, 255, 0.356);
   overflow: hidden;
@@ -968,29 +968,23 @@ header nav a:hover {
   width: 100%;
   align-items: center;
   justify-content: space-between;
+
 }
 .projectCard .btn button {
   width: 12rem;
-  padding: 10px;
-  background: rgba(0, 255, 255, 0.075);
-  border: 1px solid aqua;
+ 
+  background: transparent;
+  border: none;
   color: aqua;
   transition: 0.3s ease;
 }
 
 .projectCard .btn p {
-  text-align: center;
-  width: 7rem;
-  padding: 10px;
-  background: rgba(0, 255, 255, 0.027);
-  border: 1px solid aqua;
+  
   color: aqua;
-  border-radius: 15px;
+
 }
-.projectCard .btn button:hover {
-  transform: translateY(-2px);
-  background: rgba(0, 255, 255, 0.178);
-}
+
 
 .Contactsection {
   display: flex;
@@ -1793,7 +1787,7 @@ li {
 
 .den {
   font-family: serif;
-  text-decoration: underline;
+  text-decoration: 3px solid #00f7ff underline;
   font-style: italic;
   color: #0bffeb;
   }
@@ -2261,23 +2255,22 @@ footer {
   }
 
   .btn {
-    width: 100%;
-    display: flex;
-    flex-direction: column-reverse;
-    gap: 12px;
+    width: 110% !important;
+    
   }
   .view {
     width: 100%;
   }
-
+  .projectCard .image{
+    height: 200px;
+  }
   .projectCard .btn p {
     text-align: center;
     width: 100%;
     padding: 10px;
-    background: rgba(0, 255, 255, 0.027);
-    border: 1px solid aqua;
+  
     color: aqua;
-    border-radius: 0;
+  
   }
   .Services {
     align-items: center;
